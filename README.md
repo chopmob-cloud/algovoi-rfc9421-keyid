@@ -62,3 +62,11 @@ did_json = build_did_document("did:web:api.example.com", pub_bytes)
 ```
 
 Apache-2.0.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-rfc9421-verifier`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier): the RFC 9421 verifier reference, in Python and TypeScript
+- [`algovoi-rfc9421-signer`](https://github.com/chopmob-cloud/algovoi-rfc9421-signer): the RFC 9421 signer, in Python and TypeScript
+- [`algovoi-key-credential-binding`](https://github.com/chopmob-cloud/algovoi-key-credential-binding): RFC 9421 key-to-credential binding, with conformance vectors
+<!-- related:end -->
